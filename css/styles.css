@@ -1,0 +1,48 @@
+/* Home Page */
+
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.content-section {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.content-image {
+    display: block;
+    width: 80%;
+    max-width: 850px;
+    height: auto;
+    margin: 25px auto;
+    border-radius: 8px;
+}
+
+.content-section p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.content-section ul {
+    line-height: 2;
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 600px) {
+    .content-image {
+        width: 100%;
+    }
+
+    .hero {
+        padding: 25px 15px;
+    }
+}
+
+
+
+4. 注意图片位置
